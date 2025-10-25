@@ -1,0 +1,13 @@
+{
+    "course_code": "CSC 1401",
+    "course_title": "Computer Programming",
+    "credits": 4,
+    "lecture_hours": 3,
+    "lab_hours": 2,
+    "description": "This course covers algorithms and problem solving, basic algorithmic analysis, fundamental programming constructs and data structures, and basic algorithmic strategies. Students will learn the basic skills of constructing a problem solution and will illustrate this in labs with a high-level language (currently C). Students will also be introduced to different aspects of ethics in Computer Science.",
+    "prerequisites": [],
+    "corequisites": [],
+    "discipline": "Computer Science",
+    "category": "Computer Science Core"
+  }
+  
